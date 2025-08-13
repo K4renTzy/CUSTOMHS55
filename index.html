@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUSTOM HS KARENTZY</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1f1c2c, #928dab);
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            width: 320px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.3);
+            text-align: center;
+            color: white;
+            animation: fadeIn 0.6s ease-in-out;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: #00e0ff;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            margin-top: 10px;
+            outline: none;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(90deg, #00e0ff, #00ff94);
+            border: none;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            color: black;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+            button:hover {
+                transform: scale(1.05);
+            }
+
+        .menu {
+            display: none;
+            margin-top: 20px;
+            text-align: left;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+            .menu h3 {
+                color: #00ff94;
+                margin-bottom: 8px;
+            }
+
+        ul {
+            padding: 0;
+            list-style: none;
+        }
+
+        li {
+            padding: 8px;
+            margin: 5px 0;
+            background: rgba(255,255,255,0.05);
+            border-radius: 6px;
+            transition: background 0.2s;
+        }
+
+            li:hover {
+                background: rgba(0,255,148,0.2);
+            }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>CUSTOM HS 55%</h2>
+        <p>Enter Access Key</p>
+        <input type="password" id="keyInput" placeholder="Enter key here">
+        <button onclick="checkKey()">Unlock Menu</button>
+
+        <div class="menu" id="modMenu">
+            <h3>CUSTOM HS</h3>
+            <ul>
+                <li>• Easy Drag 30%</li>
+                <li>• Easy Headshoot 25%</li>
+            </ul>
+            <button onclick="alert('Berhasil Mengaktifkan Custom HS')">Activate</button>
+        </div>
+    </div>
+
+    <script>
+        const correctKey = "KAREN-CUSTOM-HS"; // change your key here
+
+        function checkKey() {
+            let inputKey = document.getElementById("keyInput").value;
+            if (inputKey === correctKey) {
+                document.getElementById("modMenu").style.display = "block";
+            } else {
+                alert("❌ Invalid Key! Try Again.");
+            }
+        }
+    </script>
+
+</body>
+</html>
